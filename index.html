@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AtlasQueue - Elite Web Automation & Monitoring Suite</title>
+    <style>
+        :root {
+            --bg: #111;
+            --main: #fff;
+            --accent: #3182ce;
+            --card-bg: #1a1a1a;
+        }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--main); line-height: 1.6; margin: 0; padding: 0; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        header { padding: 40px 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #333; }
+        .brand { font-size: 24px; font-weight: bold; }
+        .nav-links a { color: var(--main); text-decoration: none; margin-left: 20px; font-size: 14px; }
+        
+        .hero { padding: 100px 0; text-align: center; border-bottom: 1px solid #333; }
+        .hero h1 { font-size: 48px; line-height: 1.2; margin-bottom: 20px; }
+        .hero p { font-size: 18px; color: #a0a0a0; max-width: 700px; margin: 0 auto 40px; }
+        .btn { display: inline-block; padding: 12px 24px; background: var(--accent); color: white; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 14px; margin: 10px; }
+        .btn-outline { background: transparent; border: 1px solid #444; color: #a0a0a0; }
+
+        .features { padding: 80px 0; border-bottom: 1px solid #333; }
+        .section-title { text-align: center; font-size: 32px; margin-bottom: 60px; }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .feature-card { background: var(--card-bg); padding: 30px; border-radius: 8px; border: 1px solid #222; }
+        .feature-card h3 { color: var(--accent); margin-top: 0; }
+        .feature-card p { font-size: 14px; color: #a0a0a0; margin-bottom: 0; }
+
+        .pricing { padding: 80px 0; text-align: center; }
+        .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px; }
+        .price-card { background: var(--card-bg); padding: 40px; border-radius: 8px; border: 1px solid #222; display: flex; flex-direction: column; }
+        .price-card.featured { border-color: var(--accent); position: relative; }
+        .featured-tag { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--accent); color: white; padding: 4px 12px; font-size: 12px; border-radius: 12px; font-weight: bold; }
+        .price-card h3 { margin-top: 0; text-transform: uppercase; letter-spacing: 1px; color: #888; }
+        .price-tier { font-size: 36px; font-weight: bold; color: var(--accent); margin: 20px 0 5px; }
+        .price-sub { font-size: 14px; color: #555; margin-bottom: 30px; }
+        .price-features { list-style: none; padding: 0; margin: 0 0 40px; text-align: left; font-size: 14px; color: #a0a0a0; }
+        .price-features li { margin-bottom: 10px; border-bottom: 1px solid #222; padding-bottom: 10px; }
+
+        footer { text-align: center; padding: 40px 0; font-size: 12px; color: #444; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="brand">AtlasQueue</div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="mailto:support@atlasqueue.io">Support</a>
+            }
+        </div>
+    </header>
+
+    <div class="hero container">
+        <h1>Master Web Interactivity.<br> Elevate Repetitive Workflows.</h1>
+        <p>AtlasQueue is a high-performance automation suite designed for researchers and developers. Manage multiple sessions, monitor intelligent queues, and automate complex forms with millisecond precision.</p>
+        <a href="#pricing" class="btn">View Weekly Plans</a>
+        <a href="#features" class="btn btn-outline">Request Documentation</a>
+    </div>
+
+    <div id="features" class="features container">
+        <h2 class="section-title">Professional SaaS Solutions</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>High-Concurrency Session Management</h3>
+                <p> built with specialized C++ protocols to manage dozens of simultaneous web states. Optimized for stability and extreme data synchronization.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Intelligent Predictive Queue Analytics</h3>
+                <p>Analyze and navigate intelligent web queues with custom heuristics. Pre-processing engine ensures optimal resource allocation during high-traffic events.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Millisecond-Level Precision Engine</h3>
+                <p>Perform web interactions, data monitoring, and form submissions with millisecond precision. Zero-latency architecture for critical digital workflows.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Adaptive Challenge Resolution</h3>
+                <p>Built-in AI integration to adaptively resolve complex web challenges and CAPTCHA scenarios, ensuring continuous uptime and interactivity.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="pricing" class="pricing container">
+        <h2 class="section-title">Simple Weekly Plans</h2>
+        <div class="price-grid">
+            <div class="price-card">
+                <h3>Lite</h3>
+                <div class="price-tier">$299 TWD</div>
+                <div class="price-sub">per week</div>
+                <ul class="price-features">
+                    <li>1 Active Concurrent Session</li>
+                    <li>Adaptive Challenge Resolution</li>
+                    <li>Standard Snapshot Interactivity</li>
+                    <li>Email Support</li>
+                </ul>
+                <a href="https://queuewatch.lemonsqueezy.com/checkout" class="btn btn-outline">Choose Lite</a>
+            </div>
+            <div class="price-card featured">
+                <div class="featured-tag">PRO CHOICE</div>
+                <h3>Pro</h3>
+                <div class="price-tier">$980 TWD</div>
+                <div class="price-sub">per week</div>
+                <ul class="price-features">
+                    <li><strong>5 Active Concurrent Sessions</strong></li>
+                    <li>Adaptive Challenge Resolution</li>
+                    <li>Intelligent Queue Predictive Mode</li>
+                    <li>Priority Update Channel</li>
+                </ul>
+                <a href="https://queuewatch.lemonsqueezy.com/checkout" class="btn">Choose Pro</a>
+            </div>
+            <div class="price-card">
+                <h3>Ultra (Elite)</h3>
+                <div class="price-tier">$2,900 TWD</div>
+                <div class="price-sub">per week</div>
+                <ul class="price-features">
+                    <li><strong>50+ Active Sessions (Infinite)</strong></li>
+                    <li>Custom Environment Fingerprinting</li>
+                    <li>Priority Queue Access analytics</li>
+                    <li>24/7 Dedicated Tech Support</li>
+                </ul>
+                <a href="https://queuewatch.lemonsqueezy.com/checkout" class="btn btn-outline">Choose Ultra</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            &copy; 2026 AtlasQueue.io. Advanced Automations Division. All Rights Reserved.
+        }
+    </footer>
+
+</body>
+</html>
